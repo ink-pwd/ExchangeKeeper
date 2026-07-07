@@ -10,5 +10,5 @@ type Config struct {
 func Load() (*Config, error) {
 	var cfg Config
 
-	return &cfg, cleanenv.ReadConfig(".env", &cfg)
+	return &cfg, cleanenv.ReadEnv(&cfg)
 }
