@@ -128,6 +128,12 @@ This project was created as a portfolio microservice to demonstrate:
 
 ---
 
+## 🎥 Video Overview
+
+[![Микросервис ExchangeKeeper. Golang.](https://github.com/user-attachments/assets/247bd394-ef29-4e15-8fb2-6ee330d4e76e)](https://youtu.be/CQgHIYB0WTs)
+
+---
+
 ## 📄 License
 
 This project is available for educational purposes and portfolio demonstration.
